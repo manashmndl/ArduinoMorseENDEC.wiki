@@ -4,9 +4,19 @@ The keypad works as a T9 [Text on 9 Buttons] mobile phone keypad.
 
 If you press a button multiple times [while you're on the encoding mode] then characters assigned to the button will cycle each time you press a button within a short period of time. If you wait about `500ms`, then pressing the button will not cycle the appeared character, instead it will print out a new one after the previous one.
 
+### Changing Alphabet mode to numeric mode
+
+Press `#` to toggle between alpha and numeric mode.
+
 Here is the keypad character map
 
+## Alphabet Keymap
 ![kpd](http://i.imgur.com/NLxWyjM.png)
+
+## Numeric Keymap
+![kpdnum](http://i.imgur.com/z4U7VRP.png)
+
+
 
 # Changing Encoding to Decoding mode and vice versa
 
