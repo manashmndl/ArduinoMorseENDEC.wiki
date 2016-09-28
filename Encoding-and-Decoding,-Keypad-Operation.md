@@ -6,7 +6,7 @@ If you press a button multiple times [while you're on the encoding mode] then ch
 
 Here is the keypad character map
 
-![kpd]()
+![kpd](http://i.imgur.com/NLxWyjM.png)
 
 # Changing Encoding to Decoding mode and vice versa
 
