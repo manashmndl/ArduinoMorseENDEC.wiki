@@ -16,4 +16,6 @@ If it's connected correctly and power is available then the background light of 
 
 Press the `RESET` button couple of times until it appears. 
 
+![prsreset]()
+
 Now you're ready to encode and decode.
