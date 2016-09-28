@@ -16,4 +16,4 @@ Morse ENDEC (Encoder + Decoder) is a piece of hardware consisting of
 
 ## Labeled components
 
-![picture]
+![picture](http://i.imgur.com/z0zhLHt.jpg)
