@@ -20,9 +20,7 @@ Here is the keypad character map
 
 # Changing Encoding to Decoding mode and vice versa
 
-Press this button to change from encoding to decoding and vice versa
-
-![kpdmode]()
+Press `MOD` button to change from encoding to decoding and vice versa
 
 
 # Encode
@@ -32,10 +30,8 @@ If you power up the Arduino Board then the LCD will show `Encode:`
 And you're ready to input text with the help of the keypad. 
 
 
-
 After writing the text, **Press** and **Hold** any button for performing the encoding operation. After holding about 500ms this message will be shown and the buzzer will buzz according to encoded Morse code.
 
-![encodedmsg]()
 
 # Decode 
 
